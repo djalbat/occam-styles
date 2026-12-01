@@ -14,6 +14,8 @@ export const keywordColour = razzmatazz;
 
 export const contextColour = cadetBlue;
 
+export const backtickColour = pablo;
+
 export const metaTypeColour = cadetBlue;
 
 export const primitiveColour = sushi;
