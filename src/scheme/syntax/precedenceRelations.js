@@ -1,8 +1,8 @@
 "use strict";
 
-import { pablo, cadetBlue, spanishGreen} from "../../colours";
+import { cadetBlue, gainsborough, spanishGreen } from "../../colours";
 
-export const signColour = pablo;
+export const signColour = gainsborough;
 
 export const nameColour = cadetBlue;
 
