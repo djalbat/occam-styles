@@ -9,6 +9,7 @@ import markdownSyntaxStyle from "../style/syntax/markdown";
 import plainTextSyntaxStyle from "../style/syntax/plainText";
 import vocabularySyntaxStyle from "../style/syntax/vocabulary";
 import markdownStyleSyntaxStyle from "../style/syntax/markdownStyle";
+import precedenceRelationsSyntaxStyle from "../style/syntax/precedence-relations";
 
 const syntaxStyle = `
     
@@ -29,6 +30,8 @@ const syntaxStyle = `
   ${vocabularySyntaxStyle} 
   
   ${markdownStyleSyntaxStyle}
+  
+  ${precedenceRelationsSyntaxStyle}
   
 `;
 
