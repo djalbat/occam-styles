@@ -6,4 +6,4 @@ export const signColour = gainsborough;
 
 export const nameColour = cadetBlue;
 
-export const relationColour = spanishGreen;
+export const operatorColour = spanishGreen;
