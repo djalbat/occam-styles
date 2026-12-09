@@ -1,8 +1,8 @@
 "use strict";
 
-import { gainsborough, spanishGreen } from "../../colours";
+import { sushi, gainsborough, spanishGreen } from "../../colours";
 
-export const signColour = gainsborough;
+export const signColour = sushi;
 
 export const nameColour = gainsborough;
 

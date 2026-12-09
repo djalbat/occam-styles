@@ -1,6 +1,6 @@
 "use strict";
 
-import {nameColour, typeColour, precedenceColour, escapedBacktickColour } from "../../scheme/syntax/bnf"
+import { nameColour, typeColour, precedenceColour, escapedBacktickColour } from "../../scheme/syntax/bnf"
 
 const bnfSyntaxStyle = `
 
