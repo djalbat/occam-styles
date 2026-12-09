@@ -10,7 +10,6 @@ export const bonjour = "#e5e2e0";
 export const gainsborough = "#d8d6D2";
 export const dawn = "#b8b3a8";
 export const stardust = "#9f9f9c";
-export const naturalGray = "#8c8c88";
 export const stormDust = "#646463";
 export const emperor = "#515150";
 export const tuatara = "#363534";
@@ -57,7 +56,6 @@ export default {
   gainsborough,
   dawn,
   stardust,
-  naturalGray,
   stormDust,
   emperor,
   tuatara,
