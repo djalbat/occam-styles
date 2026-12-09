@@ -1,6 +1,6 @@
 "use strict";
 
-import { signColour, nameColour, operatorColour } from "../../scheme/syntax/precedenceRelations"
+import { signColour, nameColour, operatorColour, referenceColour } from "../../scheme/syntax/precedenceRelations"
 
 const precedenceRelationsSyntaxStyle = `
 
@@ -9,6 +9,8 @@ const precedenceRelationsSyntaxStyle = `
   div.precedence-relations.lines > div.line > div.syntax > .name { color: ${nameColour}; }
 
   div.precedence-relations.lines > div.line > div.syntax > .operator { color: ${operatorColour}; }
+
+  div.precedence-relations.lines > div.line > div.syntax > .reference { color: ${referenceColour}; }
 
 `;
 
