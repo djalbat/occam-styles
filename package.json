@@ -1,7 +1,7 @@
 {
   "name": "occam-styles",
   "author": "James Smith",
-  "version": "5.0.580",
+  "version": "5.0.581",
   "license": "MIT, Anti-996",
   "homepage": "https://github.com/djalbat/occam-styles",
   "description": "Occam's colours, syntax schemes, common styles and images.",
@@ -15,9 +15,9 @@
     "easy": "^25.1.2",
     "easy-layout": "^6.0.382",
     "easy-with-style": "^3.0.622",
-    "express": "^4.17.1",
     "juxtapose": "^4.0.147",
     "lively-cli": "^3.0.3",
+    "subservience": "^1.0.2",
     "watchful-cli": "^1.7.102"
   },
   "scripts": {
